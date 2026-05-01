@@ -1,0 +1,13 @@
+{
+  "name": "hackathon-api",
+  "version": "1.0.0",
+  "description": "Super secret hackathon API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
