@@ -15,3 +15,11 @@ Welcome to the hackathon! Your mission, should you choose to accept it, is to fi
 Happy hunting! 🕵️‍♀️
 
 *"The best place to hide a leaf is in a forest, but the best place to hide code is in history."*
+
+## API Documentation
+- `GET /` - Welcome message with hints
+- More endpoints coming soon...
+
+## Security Note
+We take security seriously! All secrets are properly managed and never committed to version control.
+*(Mistakes happen, but we learn from them!)* 🤫
